@@ -1,0 +1,73 @@
+// ============================================================================
+// BLOG & TECH TALK DATA
+// Replace image URLs with imports from src/assets/images/ when adding local files
+// ============================================================================
+export const blogPosts = [
+  {
+    id: 1,
+    slug: 'our-choices-for-top-10-tech-gadgets-in-2023',
+    tag: 'Gadgets',
+    title: 'Our Choices for Top 10 Tech Gadgets in 2023',
+    excerpt:
+      'Explore the latest devices that are reshaping productivity, home entertainment, and everyday mobile convenience.',
+    author: 'Amelia Robert',
+    date: '10 April 2023',
+    image: 'https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=900&q=80',
+    featured: true,
+  },
+  {
+    id: 2,
+    slug: 'high-quality-at-a-price-why-you-should-upgrade-to-a-smart-tv',
+    tag: 'Review',
+    title: 'High Quality at a Price: Why You Should Upgrade to a Smart TV',
+    excerpt: 'Discover the OLED and 4K HDR features making modern smart televisions worth every penny.',
+    author: 'David Chen',
+    date: '12 April 2023',
+    image: 'https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=600&q=80',
+    featured: false,
+  },
+  {
+    id: 3,
+    slug: 'how-to-choose-the-right-laptop-for-your-needs',
+    tag: 'Tips',
+    title: 'How to Choose the Right Laptop for Your Needs: Our Expert Says',
+    excerpt: 'From CPU cores to battery endurance, learn what specs truly matter for work and gaming.',
+    author: 'Rachel Kelly',
+    date: '14 April 2023',
+    image: 'https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=600&q=80',
+    featured: false,
+  },
+  {
+    id: 4,
+    slug: 'the-future-of-smart-home-technology',
+    tag: 'Guide',
+    title: 'The Future of Smart Home Technology: A Look into Our Future',
+    excerpt: 'Connected hubs, voice assistants, and automated energy savers transforming living spaces.',
+    author: 'Michael Brown',
+    date: '16 April 2023',
+    image: 'https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=600&q=80',
+    featured: false,
+  },
+  {
+    id: 5,
+    slug: 'ultimate-guide-to-tech-cyber-monday-shopping',
+    tag: 'Guide',
+    title: 'The Ultimate Guide to Tech Cyber Monday Shopping for You',
+    excerpt: 'Plan your wishlist early and spot genuine discounts across laptops, audio, and smartwatches.',
+    author: 'Sarah Lee',
+    date: '18 April 2023',
+    image: 'https://images.unsplash.com/photo-1550009158-9ebf69173e03?auto=format&fit=crop&w=600&q=80',
+    featured: false,
+  },
+  {
+    id: 6,
+    slug: 'how-to-choose-the-right-gaming-gadget',
+    tag: 'Tips',
+    title: 'How to Choose the Right Gaming Gadget for Your Needs',
+    excerpt: 'Controllers, low-latency headsets, and high-refresh monitors compared side by side.',
+    author: 'Kevin Lin',
+    date: '20 April 2023',
+    image: 'https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?auto=format&fit=crop&w=600&q=80',
+    featured: false,
+  },
+];
